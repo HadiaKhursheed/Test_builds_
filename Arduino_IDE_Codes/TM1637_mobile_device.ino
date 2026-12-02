@@ -16,10 +16,10 @@
 #define BUZZER_PIN D7   // Pin for the buzzer
 
 // --- Wi-Fi and API Credentials ---
-const char* ssid = "Airtel_Prime";      // !! IMPORTANT: Replace with your Wi-Fi SSID !!
-const char* password = "PohawithCake900";    // !! IMPORTANT: Replace with your Wi-Fi Password !!
-const char* apiKey = "e911d0203a0bcab42db9400116065775"; // !! IMPORTANT: Replace with your OpenWeatherMap API Key !!
-const char* city = "Aligarh";            // City for weather data
+const char* ssid = "wifi name";      // !! IMPORTANT: Replace with your Wi-Fi SSID !!
+const char* password = "wifi password";    // !! IMPORTANT: Replace with your Wi-Fi Password !!
+const char* apiKey = "keyy"; // !! IMPORTANT: Replace with your OpenWeatherMap API Key !!
+const char* city = "City";            // City for weather data
 const char* countryCode = "IN";          // Country Code for weather data
 
 // --- Global Objects ---
